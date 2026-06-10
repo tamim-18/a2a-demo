@@ -1,0 +1,6 @@
+# Peers the copilot discovers on startup. Edit + use the "Rescan peers"
+# button in the UI (or restart) to pick up changes.
+peers:
+  - http://localhost:9000/time
+  - http://localhost:9000/reports
+  - http://localhost:9000/storefront

@@ -1,0 +1,27 @@
+# Tiny static FAQ — keyword-matched before any LLM or peer call.
+- keywords: ["return policy", "returns", "refund"]
+  answer: |
+    Our return policy: items can be returned within 30 days of delivery in
+    original packaging. Refunds processed in 5-7 business days.
+
+- keywords: ["business hours", "open", "hours"]
+  answer: |
+    Business hours: Sun–Thu 9:00–17:00 (Asia/Dhaka). Closed Fri–Sat.
+
+- keywords: ["contact", "support", "email", "phone number"]
+  answer: |
+    Support: support@example.com · +880-XXXX-XXXXXX.
+
+- keywords: ["who are you", "your name", "what are you"]
+  answer: |
+    I'm the Business Copilot — a small assistant that handles FAQs locally
+    and delegates real work to peer A2A agents discovered at startup.
+
+- keywords: ["help", "what can you do", "capabilities"]
+  answer: |
+    I answer FAQs locally. For real work I delegate to peer agents I
+    discovered: typically a Storefront Agent (Karbar), a Reports Agent
+    (Google Sheets), and a Time Agent. Try:
+      - "list my spreadsheets"
+      - "show top selling products"
+      - "what time is it?"
